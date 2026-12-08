@@ -144,3 +144,5 @@ Pour passer d'un mode armé à un autre, désarmez d'abord.
 - La connexion est vérifiée par un keep-alive toutes les minutes ; sans
   réponse pendant 3 minutes, l'intégration se reconnecte (5 s, 10 s, 30 s,
   1 min, 2 min, puis toutes les 5 min).
+
+Envisalink, EyezOn et leurs logos sont des marques d'EyezOn Corporation. Cette intégration est non officielle, sans lien avec EyezOn Corporation ni approuvée par EyezOn Corporation.

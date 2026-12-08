@@ -84,6 +84,8 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Envisalink and EyezOn are trademarks of EyezOn; DSC and
+Apache-2.0. DSC and
 PowerSeries of Johnson Controls / Tyco; Honeywell, Ademco and Vista of their
 owners. This project is not affiliated with any of them.
+
+Envisalink, EyezOn and their logos are trademarks of EyezOn Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by EyezOn Corporation.

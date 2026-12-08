@@ -118,6 +118,7 @@ up to date at the end of every milestone.
   3 tries (5 s, 20 s) on an error.
 - **Scene events**: one per transition; none for the first mode seen after a
   start; partitions sent as strings so the select filters match.
+- 2026-12-08 — Logo: permitted (EyezOn logo; Envisalink has no logo of its own on the site); https://www.eyezon.com header logo https://www.eyezon.com/assets/img/root/EyezOn_Logo2020_blackorange_104x56.png (only size published); terms https://www.eyezon.com/terms.html reserve rights generally, no logo clause; holder read in the footer: © EyezOn Corporation. No THIRD_PARTY_NOTICES.md in this repo.
 
 ## Next patch
 

@@ -138,3 +138,5 @@ To go from one armed mode to another, disarm first.
 - The link is checked by a keep-alive every minute; with no answer for 3
   minutes, the integration reconnects (5 s, 10 s, 30 s, 1 min, 2 min, then
   every 5 min).
+
+Envisalink, EyezOn and their logos are trademarks of EyezOn Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by EyezOn Corporation.
