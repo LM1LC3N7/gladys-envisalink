@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of EyezOn, maker of Envisalink (with its trademark notice)
@@ -79,7 +81,8 @@ the notes of the version's GitHub Release.
   mode without entry delay, monitoring station).
 - Device, feature and mode names in French or English.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-envisalink/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-envisalink/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/LM1LC3N7/gladys-envisalink/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-envisalink/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-envisalink/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-envisalink/compare/v0.1.2...v0.1.3
